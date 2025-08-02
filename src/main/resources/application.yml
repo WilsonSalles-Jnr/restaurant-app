@@ -1,0 +1,7 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/db_restaurant
+    username: NOME_USUARIO_POSTGRE
+    password: SENHA_POSTGRE
+  application:
+    name: restaurant-app
